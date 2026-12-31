@@ -1,0 +1,30 @@
+
+# Dataset folders
+dataset/
+datasets/
+Dataset/
+train/
+valid/
+validation/
+test/
+
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Model files
+*.h5
+*.keras
+*.pkl
+*.joblib
+
+# IDE files
+.vscode/
+.idea/
+
+# Environment files
+.env
